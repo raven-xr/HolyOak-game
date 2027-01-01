@@ -52,10 +52,12 @@ texture_filter = 1
 [node name="Shells" type="Node2D" parent="." unique_id=515479999]
 
 [node name="GFX" type="Node2D" parent="." unique_id=455089517]
+z_index = 1
 
 [node name="SFX" type="Node2D" parent="." unique_id=1019105291]
 
 [node name="GlobalGUI" type="Control" parent="." unique_id=1548391341]
+z_index = 1
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0

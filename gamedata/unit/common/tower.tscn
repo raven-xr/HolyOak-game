@@ -1649,6 +1649,7 @@ texture = ExtResource("17_tv0p2")
 [node name="Units" type="Node2D" parent="." unique_id=2061777957]
 
 [node name="Roof" type="AnimatedSprite2D" parent="." unique_id=2120598946]
+z_index = 1
 position = Vector2(0, -56)
 scale = Vector2(1.72308, 1.72308)
 sprite_frames = SubResource("SpriteFrames_y2klm")
@@ -1667,6 +1668,7 @@ volume_db = -15.0
 bus = &"SFX"
 
 [node name="Smoke" type="Node2D" parent="." unique_id=926832640]
+z_index = 1
 
 [node name="AttackRange" type="Area2D" parent="." unique_id=1428118918]
 collision_layer = 0
